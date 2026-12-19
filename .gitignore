@@ -1,0 +1,16 @@
+.env*
+.amp/
+.ssh/
+*.pem
+*.key
+*.log
+*.jsonl
+*.xml
+*.png
+*.jpg
+*.webp
+*.tgz
+*.tar.gz
+node_modules/
+.venv/
+xfer/

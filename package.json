@@ -1,0 +1,8 @@
+{
+  "name": "phone-control-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "license": "UNLICENSED",
+  "scripts": { "start": "node server.mjs", "test": "node --test" }
+}
