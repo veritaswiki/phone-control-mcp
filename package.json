@@ -3,6 +3,6 @@
   "version": "1.0.0",
   "type": "module",
   "private": true,
-  "license": "UNLICENSED",
+  "license": "MIT",
   "scripts": { "start": "node server.mjs", "test": "node --test" }
 }
